@@ -1,3 +1,5 @@
+# Welcome to the SwtFormDesigner Wiki!
+
 # First step:
 1. Start the SwtFormDesigner, the RCP run with the default model perspective
 2. Create a new plug-in project or optional you can import the de.dc.swtform.example.ui with a lot of examples e.g.
